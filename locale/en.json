@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Inline composer completion",
+    "description": "Type in the chat composer and a grey completion preview appears right after the caret. The AI continuation follows the recent conversation in the current session; a local prompt-snippet library is also available via ; or Ctrl+Space. Tab accepts, Esc dismisses.",
+    "detail": "docs/DETAIL.md"
+  }
+}

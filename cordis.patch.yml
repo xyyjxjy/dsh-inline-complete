@@ -1,0 +1,33 @@
+- insert:
+    - id: prompt-complete
+      name: 'dsh-inline-complete'
+      config:
+        # --- Host: model request ---------------------------------------------------
+        # Per-request abort budget. Slow routes need several seconds; keep this above
+        # the slowest route you expect to use.
+        timeoutMs: 25000
+        # Output cap for one continuation. Reasoning models spend part of it on
+        # thinking; 16..2048.
+        maxTokens: 256
+        # 0..2
+        temperature: 0.2
+        # Preferred routes, best first, as provider/model. Leave empty to let the
+        # plugin learn each route's latency at runtime.
+        fastRoutes: []
+        # --- Host: recent conversation excerpt -------------------------------------
+        # Total characters of recent user/assistant dialogue sent with a request.
+        # 0 disables context entirely.
+        contextCharBudget: 2400
+        # Most recent messages considered.
+        contextMaxMessages: 6
+        # Per-message clip (keeps beginning and end).
+        contextMessageChars: 700
+        # --- Client: pacing (served to the page on /x-prompt-complete/config) ------
+        # Minimum settled characters before a model continuation is requested.
+        modelMinChars: 4
+        # Poll interval for "has the draft stopped changing", milliseconds.
+        modelTickMs: 500
+        # Continuations kept in the page cache.
+        modelCacheMax: 24
+        # Snippet preview length in characters.
+        previewChars: 42

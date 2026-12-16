@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "输入框内联补全",
+    "description": "在对话输入框里一边打字，光标后直接出现灰色续写预览。AI 补全会参考当前会话最近的对话；另有本地提示词片段库，可按 ; 或 Ctrl+Space 展开列表。Tab 接受，Esc 忽略。",
+    "detail": "docs/DETAIL.md"
+  }
+}
