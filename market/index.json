@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "title": { "en": "dsh-inline-complete", "zh": "dsh-inline-complete" },
+  "description": {
+    "en": "Market index for the dsh-inline-complete plugin.",
+    "zh": "dsh-inline-complete 插件的市场索引。"
+  },
+  "metadata": {
+    "categories": {
+      "utility": { "title": { "en": "Utility", "zh": "工具" } }
+    },
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-inline-complete",
+      "title": { "en": "Inline composer completion", "zh": "输入框内联补全" },
+      "description": {
+        "en": "Ghost-text completion in the chat composer: AI continuation from the current conversation, plus a local prompt-snippet library.",
+        "zh": "对话输入框里的灰字内联补全：结合当前会话的 AI 续写，外加本地提示词片段库。"
+      },
+      "author": "YG",
+      "homepage": "https://github.com/xyyjxjy/dsh-inline-complete#readme",
+      "repository": { "url": "https://github.com/xyyjxjy/dsh-inline-complete" },
+      "metadata": { "category": "utility", "keywords": ["dsh", "plugin", "autocomplete", "ghost-text", "composer"] },
+      "versions": [
+        {
+          "version": "0.7.0",
+          "publishTimestamp": 1797390964,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/xyyjxjy/dsh-inline-complete.git",
+            "commit": "f91f275f74da120c5a399eb8832b99d6c39c1159"
+          },
+          "engines": { "dsh": ">=0.2.0" }
+        }
+      ]
+    }
+  ]
+}
