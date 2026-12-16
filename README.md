@@ -8,13 +8,19 @@ DeepSeek Harness 的输入框补全插件：在对话输入框里打字时，光
 
 ## 安装
 
-从 DSH 的插件市场安装，或直接安装 npm 包：
+在 DSH 里从插件市场安装，或者直接把下面这个配置加到插件市场的索引地址：
 
 ```
-plugin_manager install_bundle <包名>
+https://raw.githubusercontent.com/xyyjxjy/dsh-inline-complete/main/market/index.json
 ```
 
-需要 DSH >= 0.2.0。插件使用当前会话已有的模型路线与凭据，不需要额外配置 API key。
+也可以直接按源码安装：
+
+```
+plugin_manager install_bundle git+https://github.com/xyyjxjy/dsh-inline-complete.git#f91f275f74da120c5a399eb8832b99d6c39c1159
+```
+
+需要 DSH >= 0.2.0。插件使用当前会话已有的模型路线与凭据，不需要额外配置 API key。安装或更新后需要重启 DSH 才会加载新的 Host 模块。
 
 ## 使用
 
