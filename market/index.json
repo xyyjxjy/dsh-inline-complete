@@ -31,7 +31,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/xyyjxjy/dsh-inline-complete.git",
-            "commit": "f91f275f74da120c5a399eb8832b99d6c39c1159"
+            "commit": "573624284dd61b2687226b1cc1d78f9e12ebff4b"
           },
           "engines": { "dsh": ">=0.2.0" }
         }
